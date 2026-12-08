@@ -45,7 +45,9 @@ Should this 7 million have been invested into another area? How far can 7 millio
 
 ### What will happen to the old windows?
 
-No one is really sure of the exact details about what is going to happen with the old windows, all we know for now is that they're going to be displayed in a museum. The location has not get been announced. The 7 million euro budget does not include the cost of displaying them in a museum (see source above from the Assemblée Nationale). I know I'll be taking the time to admire them when they're on display!
+The stained glass windows are going to be displayed in two museum temporarily after they have been restored, before being relocated back to the Île de la Cité when the new Notre Dame museum opens (expected in 2031). Four of the windows will be displayed in _château de Pierrefonds_ (Oise, north of Paris), while two will be displayed at _Cité de l'architecture et du patrimoine_ (architecture and heritage museum) in Paris. (source: [Élysée](https://www.elysee.fr/emmanuel-macron/2026/12/07/inauguration-des-nouveaux-vitraux-de-notre-dame-de-paris)). This museum is Paris is free on the first Sunday of the month!
+
+The 7 million euro budget does not include the cost of displaying them in a museum (see source above from the Assemblée Nationale). I know I'll be taking the time to admire them when they're on display!
 
 ### Exhibition at the Grand Palais
 
@@ -63,7 +65,7 @@ If you'd like to read more about this exhibition, you can do so [here](https://w
 
 I'm currently writing this from the comfort of my home, so I'm reserving my final judgement until I have been able to see them in person. I am very much looking forward to seeing them installed. Will they stand out? Will they blend in? How many people will be observing them? How does this shift the light? I'm excited to experience them for the first time.
 
-There are two main reasons why people are frustrated: the lose of history, and the unnecessary spending. These points are relevant event if people did like the design - most comments I've read online are talking about how ugly, and out of place they look. The history is not lost, it has just transformed. We will get the opportunity to experience the windows in a museum. My guess is they're going to be displayed at eye level, which also changes how you get to experience them!
+There are two main reasons why people are frustrated: the loss of history, and the unnecessary spending. These points are relevant event if people did like the design - most comments I've read online are talking about how ugly, and out of place they look. The history is not lost, it has just transformed. We will get the opportunity to experience the windows in a museum. My guess is they're going to be displayed at eye level, which also changes how you get to experience them!
 
 I think it's normal for a large change like this to have a strong pushback. A lot of people are struggling with the cost of living, and seeing just how much money people are spending on 'useless' things. I do not think art is useless. I do not think spending money on art is useless. But I can understand why some people do not agree with spending 7 million euros on something that is not needed. It was not _needed_! But I do also wonder how much of this pushback is amplified because it's a female artist who worked on them. There's definitely tones in a lot of the comments to suggest they would not be as loud, or as harsh as if it was a man who had been commissioned to design them.
 
