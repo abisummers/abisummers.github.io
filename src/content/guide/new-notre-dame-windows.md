@@ -1,6 +1,6 @@
 ---
 title: New stained glass windows at the Notre Dame
-description: Sunday 7th December 2026, the Notre Dame has inaugurated the new stained glass windows!
+description: Monday 7th December 2026, the Notre Dame has inaugurated the new stained glass windows!
 publishedDate: 2026-12-08
 updatedDate: 2026-12-08
 themes: ["architecture"]
