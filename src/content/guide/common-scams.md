@@ -35,7 +35,7 @@ Here are the official links to some of the monuments. On all of these websites t
 - [The Eiffel Tower](https://www.toureiffel.paris/en)
 - [Louvre](https://www.louvre.fr/en)
 - [Orsay](https://www.musee-orsay.fr/en)
-- [Versailles](https://en.chateauversailles.fr)
+- [Chateau de Versailles](https://en.chateauversailles.fr)
 
 Also be aware of AI overviews because AI can make mistakes.
 
